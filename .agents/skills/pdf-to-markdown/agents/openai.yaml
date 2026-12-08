@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF to Markdown"
+  short_description: "Convert PDFs into clean Markdown for AI reading"
+  default_prompt: "Use $pdf-to-markdown to convert this PDF into model-friendly Markdown."

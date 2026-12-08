@@ -1,0 +1,136 @@
+{
+  "created": "2026-11-10",
+  "total_pages": 797,
+  "files": [
+    {
+      "id": "S1",
+      "original_name": "掠奪性期刊-課後完整講義.pptx.pdf",
+      "original_path": "C:\\Users\\benso\\Downloads\\掠奪性期刊-課後完整講義.pptx.pdf",
+      "packaged_original": "references/originals/S1.pdf",
+      "sha256": "f6d91279bb43b08967c0b75577868ac6a1fec1376a2b0869d9dd7d6a5681fbc1",
+      "pages": 79,
+      "body_characters": 17473,
+      "notes_characters": 0
+    },
+    {
+      "id": "S2",
+      "original_name": "研究背景動機目的與論文 18 頁-課後完整講義 (1).pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\研究背景動機目的與論文 18 頁-課後完整講義 (1).pptx",
+      "packaged_original": "references/originals/S2.pptx",
+      "sha256": "06b8fb024e51bec70a7a8e5111f2d6a5e0c7f3b8c603ff52297a9e385dfe8348",
+      "pages": 57,
+      "body_characters": 26911,
+      "notes_characters": 99
+    },
+    {
+      "id": "S3",
+      "original_name": "文獻探討-課後完整講義 (1).pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\文獻探討-課後完整講義 (1).pptx",
+      "packaged_original": "references/originals/S3.pptx",
+      "sha256": "8a80b8b4f26df2ea93bc4544d25f990fa59af8c8800fda5f197bb432f94b3f56",
+      "pages": 113,
+      "body_characters": 46371,
+      "notes_characters": 101
+    },
+    {
+      "id": "S4",
+      "original_name": "研究的基本觀念-課後完整講義.pptx",
+      "original_path": "C:\\Users\\benso\\Downloads\\研究的基本觀念-課後完整講義.pptx",
+      "packaged_original": "references/originals/S4.pptx",
+      "sha256": "26685dd33b2ce8bc1924f70685d8537c9fff8f77c25a3d99d7286c9dbe9ae814",
+      "pages": 73,
+      "body_characters": 23739,
+      "notes_characters": 40
+    },
+    {
+      "id": "S5",
+      "original_name": "研究題目與研究計畫-課後完整講義.pptx",
+      "original_path": "C:\\Users\\benso\\Downloads\\研究題目與研究計畫-課後完整講義.pptx",
+      "packaged_original": "references/originals/S5.pptx",
+      "sha256": "ffacb8f137787825a1bda93548c09080db5fdb725592bafa5761dad57e4e5294",
+      "pages": 85,
+      "body_characters": 37342,
+      "notes_characters": 74
+    },
+    {
+      "id": "S6",
+      "original_name": "抽象階梯、理論假說與觀念架構.pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\講義\\抽象階梯、理論假說與觀念架構.pptx",
+      "packaged_original": "references/originals/S6.pptx",
+      "sha256": "66787d8c58eae538263823a702ec94e7876d7079fa8d07a5aa24a9391a82c0e5",
+      "pages": 123,
+      "body_characters": 49852,
+      "notes_characters": 9,
+      "source_file_id": "file_00000000cee082119a88481aeb44a482"
+    },
+    {
+      "id": "S7",
+      "original_name": "研究設計_衡量與抽樣-課後完整講義.pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\講義\\研究設計_衡量與抽樣-課後完整講義.pptx",
+      "packaged_original": "references/originals/S7.pptx",
+      "sha256": "c09fb750b23c2742dcf3e394e97d6177bc6c9c3f3877d54297aebd2705a827db",
+      "pages": 71,
+      "body_characters": 22062,
+      "notes_characters": 2,
+      "source_file_id": "file_00000000daa082119c8cb8695dfadf37"
+    },
+    {
+      "id": "S8",
+      "original_name": "研究設計_質化-課後完整講義.pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\講義\\研究設計_質化-課後完整講義.pptx",
+      "packaged_original": "references/originals/S8.pptx",
+      "sha256": "9997015043579f1c75a3c039cfa83af59d3ea33926f59c590fa3df322310bd4a",
+      "pages": 51,
+      "body_characters": 16516,
+      "notes_characters": 22,
+      "source_file_id": "file_000000004cc082119d4676f40bc4fb53"
+    },
+    {
+      "id": "S9",
+      "original_name": "研究設計_量化-課後完整講義.pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\講義\\研究設計_量化-課後完整講義.pptx",
+      "packaged_original": "references/originals/S9.pptx",
+      "sha256": "ce3a38018007dd653175f78b5b5767240d81516499df6ae460861197b8e2555e",
+      "pages": 47,
+      "body_characters": 7857,
+      "notes_characters": 25,
+      "source_file_id": "file_0000000075448211a1ffe23ab5fbba14"
+    },
+    {
+      "id": "S10",
+      "original_name": "研究設計_個案撰寫-課後完整講義.pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\講義\\研究設計_個案撰寫-課後完整講義.pptx",
+      "packaged_original": "references/originals/S10.pptx",
+      "sha256": "ff3b49c8c94a2f8e580c0f7a6c72500bb5a04d976e8f2d527d9d94b8a8783e3d",
+      "pages": 40,
+      "body_characters": 11248,
+      "notes_characters": 27,
+      "source_file_id": "file_0000000057b4820693e49503ce386ab7"
+    },
+    {
+      "id": "S11",
+      "original_name": "研究結果 & 討論與結論.pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\講義\\研究結果 & 討論與結論.pptx",
+      "packaged_original": "references/originals/S11.pptx",
+      "sha256": "304c22c22ab25f51023a9f07895c31659f5da3783be2f4d0ea78222fd1d03e93",
+      "pages": 58,
+      "body_characters": 25303,
+      "notes_characters": 0,
+      "source_file_id": "file_000000005a9c82118f973866946eab9f"
+    }
+  ],
+  "updated": "2026-12-05",
+  "archived_versions": [
+    {
+      "id": "S6-20261117",
+      "original_name": "抽象階梯、理論假說與觀念架構.pptx",
+      "original_path": "C:\\Users\\benso\\Downloads\\抽象階梯、理論假說與觀念架構.pptx",
+      "packaged_original": "references/originals/S6-20261117.pptx",
+      "sha256": "a4e2857fda2385e1f5d2bf1d95c469cfd91adbb5294c3cc74d2b3ac69ca09673",
+      "pages": 90,
+      "body_characters": 42350,
+      "notes_characters": 0,
+      "text": "references/sources/S6-20261117.md"
+    }
+  ]
+}

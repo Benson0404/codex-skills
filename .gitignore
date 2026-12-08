@@ -1,0 +1,3 @@
+__pycache__/
+*.py[cod]
+/.agents/skills/pdf-to-markdown/runtime/

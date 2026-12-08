@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel 操作與分析技巧"
+  short_description: "依臺科大教材整理 Excel 資料清理、計算及報表輸出的操作技巧"
+  default_prompt: "使用 $excel-production-techniques 檢查這份 Excel 的資料欄位、公式與報表，並驗證結果是否正確。"

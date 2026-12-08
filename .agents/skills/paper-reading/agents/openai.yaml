@@ -1,0 +1,4 @@
+interface:
+  display_name: "論文閱讀"
+  short_description: "依研究問題帶讀論文，搭配白話解說、文獻探討與證據核對，整理心智圖"
+  default_prompt: "使用 $paper-reading 帶我閱讀這篇論文，依緒論、結論、方法、文獻探討、結果的順序，以白話解釋並整理重點與回想問題。"
