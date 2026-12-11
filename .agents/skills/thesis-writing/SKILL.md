@@ -22,7 +22,7 @@ description: 依林孟彥研究方法教材協助論文選題、研究計畫、�
 | 問卷預試、次級資料、實驗、時間設計、三角檢證及混合方法 | [量化研究](references/quantitative-research.md) |
 | 研究型個案、教學個案、選案、證據鏈、品質及教學指引 | [個案撰寫](references/case-writing.md) |
 | 背景、動機、目的、重要性、摘要、篇幅 | [緒論與文章結構](references/introduction-structure.md) |
-| 找文獻、文獻綜整、假說、核心文獻 | [文獻探討](references/literature.md) |
+| 找文獻、推薦參考文獻、文獻綜整 | [老師推薦的期刊與搜尋順序](references/journal-search.md)、[文獻探討](references/literature.md) |
 | 研究日誌、文獻管理、讀寫銜接 | [研究日誌與引文](references/journal-citations.md) |
 | 架構圖、研究設計、結果、討論、限制與全稿檢查 | [架構與全稿修改](references/framework-review.md) |
 | 結果呈現、3C、討論文獻對照、貢獻、意涵、限制與結論 | [研究結果與討論結論](references/results-discussion.md) |
