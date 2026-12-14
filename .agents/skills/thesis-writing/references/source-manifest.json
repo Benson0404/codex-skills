@@ -1,6 +1,6 @@
 {
   "created": "2026-11-10",
-  "total_pages": 797,
+  "total_pages": 876,
   "files": [
     {
       "id": "S1",
@@ -117,9 +117,20 @@
       "body_characters": 25303,
       "notes_characters": 0,
       "source_file_id": "file_000000005a9c82118f973866946eab9f"
+    },
+    {
+      "id": "S12",
+      "original_name": "論文撰寫-課後完整講義.pptx",
+      "original_path": "C:\\D\\台科大\\孟彥\\講義\\論文撰寫-課後完整講義.pptx",
+      "packaged_original": "references/originals/S12.pptx",
+      "sha256": "321800446333eaa9a995350338322ad5b268e2a55d15ca875ca05e12f298fc73",
+      "pages": 79,
+      "body_characters": 27048,
+      "notes_characters": 9,
+      "source_file_id": "file_000000008990821180a758410d5201ba"
     }
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-15",
   "archived_versions": [
     {
       "id": "S6-20261117",
