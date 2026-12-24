@@ -5,7 +5,7 @@ description: 依林孟彥研究方法教材協助論文選題、研究計畫、�
 
 # 論文寫作與研究方法
 
-將十二份教材轉為可執行的研究與寫作判準。預設繁體中文，配合使用者指定的語言、學科、論文類型、指導意見與目標期刊。重點是協助使用者產出或改善當前所需的論文內容，不必每次展示完整方法清單。
+將十三份教材轉為可執行的研究與寫作判準。預設繁體中文，配合使用者指定的語言、學科、論文類型、指導意見與目標期刊。重點是協助使用者產出或改善當前所需的論文內容，不必每次展示完整方法清單。
 
 ## 開始工作
 
@@ -27,6 +27,7 @@ description: 依林孟彥研究方法教材協助論文選題、研究計畫、�
 | 架構圖、研究設計、結果、討論、限制與全稿檢查 | [架構與全稿修改](references/framework-review.md) |
 | 結果呈現、3C、討論文獻對照、貢獻、意涵、限制與結論 | [研究結果與討論結論](references/results-discussion.md) |
 | 全稿起草、摘要與題名精修、段落與 ECRS 改稿、回覆評審、口試 | [論文撰寫與評閱](references/manuscript-writing.md) |
+| 研究倫理、智財、FFP、資料與參與者保護、掛名及投稿 | [研究倫理](references/research-ethics.md) |
 | 投稿方向、期刊風險、編輯專文與特刊 | [投稿與期刊判斷](references/publication.md) |
 | 需要具體正反例或圖解 | [教材案例](references/examples.md)、[圖像補充](references/visual-notes.md) |
 | 要建立表格或工作文件 | [可用工作表](references/worksheets.md)，按需使用，不強制填滿 |
@@ -46,6 +47,8 @@ description: 依林孟彥研究方法教材協助論文選題、研究計畫、�
 - 不把 18 頁、80/15/5、每組引文三篇、核心文獻篇數、期刊排名或老師偏好當通用硬性規定；詳見適用邊界。學校、學科與期刊的明確要求優先。
 - 涉及期刊目前的收錄、費用、排名、投稿規定、特刊期限或機構採認時，當次查官方資料並附日期與來源。歷史教材不等於即時查證。
 
+- 涉及資料蒐集、分析、引用、共同作者與投稿時，依 [研究倫理](references/research-ethics.md) 檢查來源歸屬、知情同意、資料完整性與發表責任。
+
 ## 修改與交付
 
 寫作任務直接交付可用文字；評閱任務先指出影響研究成立的問題，再給對應修法。對重大缺口說明缺什麼證據及如何取得，不能以文字修飾掩蓋。必要時使用工作表呈現對齊關係、文獻證據或修改優先序。
@@ -54,4 +57,4 @@ description: 依林孟彥研究方法教材協助論文選題、研究計畫、�
 
 ## 完整教材的查閱方式
 
-[S1 期刊](references/sources/S1.md)、[S2 緒論](references/sources/S2.md)、[S3 文獻](references/sources/S3.md)、[S4 基本觀念](references/sources/S4.md)、[S5 選題計畫](references/sources/S5.md)、[S6 抽象階梯](references/sources/S6.md)、[S7 研究設計](references/sources/S7.md)、[S8 質化研究](references/sources/S8.md)、[S9 量化研究](references/sources/S9.md)、[S10 個案撰寫](references/sources/S10.md)、[S11 結果與討論結論](references/sources/S11.md)、[S12 論文撰寫](references/sources/S12.md) 保留現行十二份教材全部 876 頁可擷取文字、可用備註及連結。S6 已更新為本次 123 頁版本；先前 90 頁版本另存歷史來源，詳見來源總表。先搜尋對應詞，再讀相關頁及前後頁，避免把錯誤示例當建議。圖片內未轉成文字的細節保留於包內原檔；重要圖表另有圖像補充。無須每次載入全部教材。
+[S1 期刊](references/sources/S1.md)、[S2 緒論](references/sources/S2.md)、[S3 文獻](references/sources/S3.md)、[S4 基本觀念](references/sources/S4.md)、[S5 選題計畫](references/sources/S5.md)、[S6 抽象階梯](references/sources/S6.md)、[S7 研究設計](references/sources/S7.md)、[S8 質化研究](references/sources/S8.md)、[S9 量化研究](references/sources/S9.md)、[S10 個案撰寫](references/sources/S10.md)、[S11 結果與討論結論](references/sources/S11.md)、[S12 論文撰寫](references/sources/S12.md)、[S13 研究倫理](references/sources/S13.md) 保留現行十三份教材全部 928 頁可擷取文字、可用備註及連結。S6 已更新為本次 123 頁版本；先前 90 頁版本另存歷史來源，詳見來源總表。先搜尋對應詞，再讀相關頁及前後頁，避免把錯誤示例當建議。圖片內未轉成文字的細節保留於包內原檔；重要圖表另有圖像補充。無須每次載入全部教材。

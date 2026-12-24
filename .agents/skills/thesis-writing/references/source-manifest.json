@@ -1,6 +1,6 @@
 {
   "created": "2026-11-10",
-  "total_pages": 876,
+  "total_pages": 928,
   "files": [
     {
       "id": "S1",
@@ -128,9 +128,20 @@
       "body_characters": 27048,
       "notes_characters": 9,
       "source_file_id": "file_000000008990821180a758410d5201ba"
+    },
+    {
+      "id": "S13",
+      "original_name": "_________________°__________________.pptx",
+      "original_path": "C:\\Users\\benso\\Downloads\\_________________°__________________.pptx",
+      "packaged_original": "references/originals/S13.pptx",
+      "sha256": "eda5b189fa8933a2705b635706b555ae74de69fd4d97cdeef3adfca0ded32e9e",
+      "pages": 52,
+      "body_characters": 12214,
+      "notes_characters": 6,
+      "source_file_id": "file_00000000a1508211b4c5ef3088828841"
     }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12",
   "archived_versions": [
     {
       "id": "S6-20261117",
